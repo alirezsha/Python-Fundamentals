@@ -9,4 +9,4 @@ while True:
     if second_number == 'q':
         break
     result = int(first_number) / int(second_number)
-    print(result)
+    print(result
