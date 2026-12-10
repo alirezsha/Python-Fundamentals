@@ -1,4 +1,4 @@
-print('Enter two numbers to divide.'
+print('Enter two numbers to divide.')
 print('Exit the program by entering q.')
 
 while True:
