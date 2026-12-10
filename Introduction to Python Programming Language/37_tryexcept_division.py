@@ -13,4 +13,4 @@ while True:
     except ZeroDivisionError:
         print('It is impossible to divide a number by zero.')
     else:
-        print('\n', result
+        print('\n', result)
