@@ -1,7 +1,7 @@
 file_path = 'data_1.txt'
 
 try:
-    with open(file_path) as f
+    with open(file_path) as f:
         contents = f.read()
 except FileNotFoundError:
     print('The file does not exist.')
