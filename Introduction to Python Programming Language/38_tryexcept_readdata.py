@@ -1,4 +1,4 @@
-file_path 'data_1.txt'
+file_path = 'data_1.txt'
 
 try:
     with open(file_path) as f:
