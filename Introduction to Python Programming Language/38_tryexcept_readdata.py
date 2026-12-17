@@ -8,4 +8,4 @@ except FileNotFoundError:
 else:
     words = contents.split()
     number_of_words = len(words)
-    print(f'file {file_path} has {number_of_words} words.'
+    print(f'file {file_path} has {number_of_words} words.')
