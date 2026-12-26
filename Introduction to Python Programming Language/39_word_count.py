@@ -14,4 +14,4 @@ file_path = ['a.txt',
              'data_1.txt',
              'data_2w.txt']
 for file in file_path:
-    word_count(file
+    word_count(file)
