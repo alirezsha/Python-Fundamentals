@@ -1,4 +1,4 @@
-def word_count(file_path)
+def word_count(file_path):
     try:
         with open(file_path) as f:
             contents = f.read()
